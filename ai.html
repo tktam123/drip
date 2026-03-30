@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StyleAI — Outfit Recommender</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="ai.css">
+</head>
+
+<body>
+<div class="app">
+    <div class="header">
+        <div class="badge">AI Powered</div>
+        <h1>Style<span>AI</span></h1>
+        <p>Your personal outfit recommender. Tell me the occasion and I'll put together a look.</p>
+    </div>
+
+    <div class="chat-area" id="chatArea">
+        <div class="message ai">
+            <div class="avatar">✨</div>
+            <div class="bubble">
+                Hey! I'm your style assistant. What are you dressing for today? Pick an occasion or type your own.
+            </div>
+        </div>
+    </div>
+
+    <div class="quick-options" id="quickOptions">
+        <button class="quick-btn" onclick="sendQuick('Casual day out')">Casual day out</button>
+        <button class="quick-btn" onclick="sendQuick('Job interview')">Job interview</button>
+        <button class="quick-btn" onclick="sendQuick('Date night')">Date night</button>
+        <button class="quick-btn" onclick="sendQuick('University lecture')">Uni lecture</button>
+        <button class="quick-btn" onclick="sendQuick('Night out clubbing')">Night out</button>
+        <button class="quick-btn" onclick="sendQuick('Gym workout')">Gym</button>
+    </div>
+
+    <div class="input-bar">
+        <input type="text" id="userInput" placeholder="Describe the occasion or vibe..." 
+        onkeydown="if(event.key==='Enter')sendMessage()">
+        <button class="send-btn" onclick="sendMessage()">➤</button>
+    </div>
+</div>
+
+<script src="ai.js"></script>
+</body>
+</html>
